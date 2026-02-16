@@ -1,0 +1,11 @@
+services:
+  fraud-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=models/fraud_model.pkl
+      - METADATA_PATH=models/model_metadata.json
+    volumes:
+      - ./models:/app/models
+    restart: unless-stopped

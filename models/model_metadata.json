@@ -1,0 +1,29 @@
+{
+  "model_version": "1.0.0",
+  "trained_at": "2026-02-15T21:16:33.270079",
+  "features": [
+    "amount",
+    "hour_of_day",
+    "day_of_week",
+    "is_international",
+    "is_online",
+    "merchant_risk_score",
+    "distance_from_home",
+    "transaction_count_24h",
+    "avg_amount_7d",
+    "time_since_last_txn_minutes",
+    "card_age_days",
+    "num_declined_24h",
+    "amount_to_avg_ratio",
+    "is_night",
+    "high_velocity"
+  ],
+  "n_training_samples": 156800,
+  "n_test_samples": 20000,
+  "metrics": {
+    "roc_auc": 1.0,
+    "avg_precision": 0.9976,
+    "cv_roc_auc_mean": 1.0
+  },
+  "threshold": 0.5
+}
